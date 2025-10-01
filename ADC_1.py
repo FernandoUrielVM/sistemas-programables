@@ -14,4 +14,5 @@ while True:
  # Rango de voltaje con ATTN_2_5DB: 0.0V - 1.5V
     print("Valor ADC:", valor_adc, " - Voltaje:", round(voltaje, 2), "V") # Imprimir el valor ADC y el voltaje correspondiente
     sleep(1)
+    print("prueba")
  # Esperar 1 segundo antes de la siguiente lectura
